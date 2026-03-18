@@ -1,0 +1,9 @@
+.input-highlight {
+    padding: 10px;
+    border: 2px solid #ccc; /* Default border color */
+    transition: border-color 0.3s ease-in-out; /* Transition effect for the border color */
+}
+
+.input-highlight:focus {
+    border-color: #4CAF50; /* Highlight color when the input field is focused */
+}
